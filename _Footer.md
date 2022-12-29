@@ -1,2 +1,1 @@
-This machine is designed to clean a shoe . only one shoe can be placed at a time.  this machine can clean both top and bottom of the shoe.   Soft brushes are used to clean the shoe. Size of the machine within 3ft*3ft*3ft. All size of shoe can be cleaned without using water. The machine is capable to clean a shoe within 2min.
-Machine uses electrical energy to operate. Indications are used after the complition of cleaning.  
+
